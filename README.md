@@ -2,6 +2,8 @@
 
 Aplikasi Android luring untuk petani kopi Arabika anggota koperasi: memetakan kebun, mendata pohon, menjadwalkan perawatan, dan mencatat panen.
 
+![Situs Kebun Radjo](docs/kebun-radjo.png)
+
 ## Kegunaan
 
 - Memetakan batas kebun dan mendata pohon.
